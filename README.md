@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Horizon Game Launcher" width="100%">
-</p>
+<img width="2560" height="760" alt="image" src="https://github.com/user-attachments/assets/552ee9ff-f7df-4e87-ad31-272e6d0e34cb" />
 
 <p align="center">
   A customizable, portable game launcher for Windows. Keep every game in one place, make it look the way you want, and launch it with a click or a controller.
@@ -70,3 +68,7 @@ To update the app without losing anything, back up `HorizonData`, replace the ap
 - Horizon is not affiliated with Valve, Steam, GOG or any game publisher. Game names and artwork belong to their owners.
 
 Built with [Electron](https://www.electronjs.org).
+
+
+
+<img width="1280" height="640" alt="image" src="https://github.com/user-attachments/assets/d92b06e8-87a7-4703-800f-9bdee99d0970" />
